@@ -1,6 +1,6 @@
 {
   "gameVersion": "4.10.3",
-  "updatedAt": "2026-11-30T03:30:55.724Z",
+  "updatedAt": "2026-12-01T03:30:42.952Z",
   "updatedBy": "influx-enrich",
   "data": {
     "1_3": {
@@ -1942,7 +1942,7 @@
       "sell": 168
     },
     "120_778": {
-      "sell": 56
+      "sell": 315
     },
     "120_69": {
       "buy": 128
